@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PFO2 - NBA Zone</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0a0a0a;
+      color: #fff;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .container {
+      text-align: center;
+      padding: 2rem;
+      max-width: 700px;
+      width: 100%;
+    }
+    .logo { font-size: 3rem; margin-bottom: 0.5rem; }
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.3rem;
+      background: linear-gradient(90deg, #1D428A, #C8102E);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtitle { color: #aaa; margin-bottom: 0.3rem; }
+    .student { color: #666; font-size: 0.85rem; margin-bottom: 2.5rem; }
+    .cards { display: flex; flex-direction: column; gap: 1rem; }
+    .card {
+      background: #111;
+      border: 1px solid #1D428A;
+      border-radius: 12px;
+      padding: 1.4rem 2rem;
+      text-decoration: none;
+      color: #fff;
+      transition: all 0.25s;
+      display: flex;
+      align-items: center;
+      gap: 1.2rem;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: #C8102E;
+      background: #1a1a2e;
+    }
+    .num {
+      font-size: 2rem;
+      font-weight: bold;
+      color: #1D428A;
+      min-width: 45px;
+    }
+    .card:hover .num { color: #C8102E; }
+    .info { text-align: left; }
+    .title { font-size: 1.05rem; font-weight: 600; }
+    .desc { font-size: 0.82rem; color: #888; margin-top: 0.2rem; }
+    .badge {
+      display: inline-block;
+      font-size: 0.7rem;
+      padding: 0.2rem 0.5rem;
+      border-radius: 20px;
+      margin-top: 0.4rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+    }
+    .badge-claude {
+      background: #2a1f3d;
+      color: #a78bfa;
+      border: 1px solid #7c3aed;
+    }
+    .badge-gemini {
+      background: #1a2a1a;
+      color: #4ade80;
+      border: 1px solid #16a34a;
+    }
+    .card:hover .desc { color: #bbb; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">🏀</div>
+    <h1>NBA ZONE — PFO2</h1>
+    <p class="subtitle">Desarrollo de Sistemas Web (Front End) - 2° D</p>
+    <p class="student">Estudiante: Torrent Hugo · IFTS N°29</p>
+
+    <div class="cards">
+
+      <a href="prompt.html" class="card">
+        <div class="num">01</div>
+        <div class="info">
+          <div class="title">📄 Prompt Utilizado</div>
+          <div class="desc">Texto plano del prompt diseñado para generar la Landing Page de NBA</div>
+        </div>
+      </a>
+
+      <a href="agent1/index.html" class="card">
+        <div class="num">02</div>
+        <div class="info">
+          <div class="title">🤖 Landing Page — Agente 1</div>
+          <div class="desc">Generada con Google Antigravity</div>
+          <span class="badge badge-claude">Claude Sonnet 4.6 (Thinking)</span>
+        </div>
+      </a>
+
+      <a href="agent2/index.html" class="card">
+        <div class="num">03</div>
+        <div class="info">
+          <div class="title">🤖 Landing Page — Agente 2</div>
+          <div class="desc">Generada con Google Antigravity</div>
+          <span class="badge badge-gemini">Gemini 3.1 Pro</span>
+        </div>
+      </a>
+
+    </div>
+  </div>
+</body>
+</html>

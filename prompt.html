@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prompt NBA Zone</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      background: #0a0a0a;
+      color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+      padding: 2rem;
+    }
+    .back {
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      color: #1D428A;
+      text-decoration: none;
+      font-size: 0.9rem;
+    }
+    .back:hover { color: #C8102E; }
+    h1 {
+      font-size: 1.8rem;
+      margin-bottom: 0.5rem;
+      background: linear-gradient(90deg, #1D428A, #C8102E);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .subtitle { color: #666; font-size: 0.85rem; margin-bottom: 2rem; }
+    pre {
+      background: #111;
+      border: 1px solid #1D428A;
+      border-radius: 12px;
+      padding: 2rem;
+      white-space: pre-wrap;
+      word-wrap: break-word;
+      line-height: 1.7;
+      color: #ccc;
+      font-family: 'Courier New', monospace;
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+  <a href="index.html" class="back">← Volver a la portada</a>
+  <h1>📄 Prompt Utilizado</h1>
+  <p class="subtitle">PFO2 — Prompt Engineering en Agentes de IA · IFTS N°29</p>
+  <pre>
+# Rol
+Eres un desarrollador frontend senior especializado en diseño web moderno y experiencia 
+de usuario deportiva.
+
+# Tarea
+Crea una Landing Page completa, profesional y visualmente atractiva en un único archivo 
+HTML con CSS y JavaScript embebidos (sin frameworks externos, solo vanilla JS y CSS puro).
+
+# Tema
+Landing Page informativa sobre la NBA: equipos y reglas del juego. 
+El nombre del sitio es "NBA ZONE — Tu guía definitiva del básquet".
+
+# Secciones requeridas (en este orden)
+
+1. **Header**: Navbar fijo con logo "🏀 NBA ZONE" y menú de navegación con links ancla 
+   a cada sección: Inicio, Equipos, Reglas, Leyendas, Contacto.
+   Fondo oscuro semitransparente con efecto blur al hacer scroll.
+
+2. **Hero Section**: Fondo con gradiente de azul oscuro a negro con efecto de cancha 
+   de básquet sutil. Título principal: "Descubrí el mundo de la NBA". Subtítulo: 
+   "Equipos, reglas, historia y todo lo que necesitás saber sobre el mejor básquet 
+   del mundo". Botón CTA: "Explorar ahora" que haga scroll a la sección de equipos.
+
+3. **Equipos Destacados**: Grilla de 6 cards, una por cada equipo icónico:
+   - Los Angeles Lakers (color: #552583, emoji: 💜)
+   - Boston Celtics (color: #007A33, emoji: 💚)
+   - Chicago Bulls (color: #CE1141, emoji: ❤️)
+   - Golden State Warriors (color: #1D428A, emoji: 💙)
+   - Miami Heat (color: #98002E, emoji: 🔥)
+   - New York Knicks (color: #006BB6, emoji: 🔵)
+   Cada card debe mostrar: emoji del equipo, nombre, conferencia (Este/Oeste), 
+   ciudad, y un dato curioso o número de campeonatos. Efecto hover con el color 
+   del equipo.
+
+4. **Reglas del Juego**: Sección con fondo ligeramente diferente. Mostrar 6 reglas 
+   fundamentales de la NBA en formato de cards con ícono, título y descripción:
+   - ⏱️ Duración del partido: 4 cuartos de 12 minutos cada uno
+   - 🏀 24 segundos: El equipo debe intentar encestar en 24 segundos o pierde la posesión
+   - 5️⃣ 5 jugadores: Cada equipo tiene 5 jugadores en cancha simultáneamente
+   - 3️⃣ Triple doble: Anotar dos puntos desde más allá de la línea de 3 puntos
+   - 🚫 Faltas: Un jugador es expulsado al acumular 6 faltas personales
+   - 🏆 Playoffs: Los 8 mejores de cada conferencia clasifican a los playoffs
+
+5. **Leyendas de la NBA**: 3 cards con foto placeholder (círculo con inicial), nombre, 
+   apodo, equipo más representativo y logro destacado:
+   - Michael Jordan — "Air Jordan" — Chicago Bulls — 6 campeonatos, 6 MVP de Finals
+   - LeBron James — "King James" — Lakers/Heat/Cavaliers — 4 campeonatos, récord de puntos
+   - Kobe Bryant — "Black Mamba" — Los Angeles Lakers — 5 campeonatos, 81 puntos en un juego
+
+6. **Formulario de Contacto**: Título "¿Tenés alguna pregunta sobre la NBA?". 
+   Campos: Nombre, Email, Equipo favorito (dropdown con los 30 equipos de la NBA), 
+   Mensaje, y botón "Enviar pregunta". Solo maquetado visual, sin backend.
+
+7. **Footer**: Logo "🏀 NBA ZONE", descripción "Tu fuente de información sobre la NBA", 
+   links de navegación, íconos de redes sociales (🐦 Twitter, 📸 Instagram, 
+   📘 Facebook, ▶️ YouTube) y texto "Este sitio es de carácter informativo y educativo. 
+   No tiene afiliación oficial con la NBA."
+
+# Requisitos técnicos
+- Un solo archivo index.html autocontenido
+- CSS moderno con variables CSS, flexbox y grid
+- Paleta de colores: 
+    Primario: #1D428A (azul NBA)
+    Acento: #C8102E (rojo NBA)
+    Fondo principal: #0a0a0a (negro)
+    Fondo cards: #1a1a1a
+    Texto: #ffffff y #cccccc
+- Tipografía: Google Fonts — "Bebas Neue" para títulos, "Inter" para texto
+- Responsive: mobile, tablet y desktop con media queries
+- Animaciones: fade-in al hacer scroll (IntersectionObserver), hover suave en cards
+- Navbar que cambia de estilo al hacer scroll hacia abajo
+
+# Restricciones
+- No usar frameworks como React, Vue o Angular
+- No usar librerías CSS como Bootstrap o Tailwind
+- Todo el código en un único archivo HTML
+- El resultado debe poder abrirse directamente en el navegador sin servidor
+
+# Resultado esperado
+Un archivo index.html completo, funcional y visualmente impactante sobre la NBA, 
+listo para subir a GitHub y desplegar en Vercel.
+  </pre>
+</body>
+</html>
