@@ -14,7 +14,7 @@
 
 ## 🔗 Deploy
 
-> **[👉 Ver proyecto completo en Vercel](https://tu-proyecto.vercel.app)**
+> **[👉 Ver proyecto completo en Vercel](https://pfo-2-front-end-2-d-torrent.vercel.app/)**
 
 ---
 
@@ -26,10 +26,10 @@ Diseñar y estructurar un único prompt inicial de alta precisión para generar 
 
 ## 🤖 Agentes Utilizados
 
-| # | Agente | Modelo | Link |
-|---|--------|--------|------|
-| 1 | Google Antigravity | Claude Sonnet 4.6 (Thinking) | [Ver Landing](https://tu-proyecto.vercel.app/agent1) |
-| 2 | Google Antigravity | Gemini 3.1 Pro | [Ver Landing](https://tu-proyecto.vercel.app/agent2) |
+| # | Agente | Modelo |
+|---|--------|--------|
+| 1 | Google Antigravity | Claude Sonnet 4.6 (Thinking) |
+| 2 | Google Antigravity | Gemini 3.1 Pro |
 
 ---
 
